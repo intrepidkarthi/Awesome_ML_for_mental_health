@@ -3,6 +3,7 @@ A curated list (currently 252 papers) of awesome work on machine learning for me
 
 ## 2020
 
+- [DailyVox](https://getdailyvox.com) - iOS voice diary using on-device NLP (Apple NaturalLanguage framework) for automatic mood/emotion detection from journal entries. ([App Store](https://apps.apple.com/app/id6760454642))
 Emotion based facial expression detection using machine learning. 	Aslam, Qadri, Shehzad et al.	http://www.lifesciencesite.com/lsj/lsj170820/06_36691lsj170820_35_43.pdf
 
 Jointly fine-tuning 'bert-like' self supervised models to improve multimodal speech emotion recognition.	Siriwardhana, Reis, Weerasekera, Nanayakkara	https://arxiv.org/pdf/2008.06682.pdf
